@@ -22,7 +22,7 @@
 10070 IF ?(cmd+i%)=ASC("t") THEN GOSUB 10160
 10080 IF ?(cmd+i%)=ASC("r") THEN GOSUB 10190
 10090 IF ?(cmd+i%)=ASC("d") THEN GOSUB 10220
-10100 IF ?(cmd+i%)=ASC("f") THEN GCOL 0,?(c+i%):PLOT 128,?(x+i%),?(y+i%)
+10100 IF ?(cmd+i%)=ASC("f") THEN GCOL 0,?(c+i%):PLOT 133,?(x+i%),?(y+i%)
 10110 NEXT i%:GCOL 0,pen%:VDU 26
 10120 RETURN
 10130 REM ********** draw a line
