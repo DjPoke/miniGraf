@@ -13,8 +13,8 @@ While in miniGraf, type h to view help.
 
 *) When you export a picture you've done as a BASIC file, don't forget to add this line of code before : "MODE 8:VDU 26:COLOUR 128:CLS:VDU 23,1,0:VDU 23,0,&C0,0"
 
-*) Don't forget the image you save can be in the application folder or in the root folder, depending on what commands you use to run miniGraf.
-   If you use *CD miniGraf and RUN"miniGraf", the images will be saved in miniGraf folder.
+*) Don't forget the image you save can be in miniGraf folder or in the root folder, depending on what commands you use to run miniGraf.
+   If you use *CD miniGraf, *BBCBASIC24 and LOAD"miniGraf", RUN, the images will be saved in miniGraf's folder.
 
 
 Simple example:
